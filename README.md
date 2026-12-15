@@ -10,12 +10,15 @@ Od dwóch miesięcy badam rynek FDE z różnych stron: ogłoszenia, raporty, CV,
 
 ## Co dostajesz
 
+Skill nie zmienia Twojego doświadczenia i niczego nie dopisuje. Najpierw szuka ścieżki, która wynika z Twojego unikalnego połączenia doświadczeń i cech: roli przejściowej na teraz i kierunku na później. Dopiero potem proponuje zmiany w CV, a Ty sprawdzasz je na rynku jak test. Na górę idzie to, co w dobie AI jest u Ciebie naprawdę cenne i Twoje, a nie generyczny tekst wygenerowany przez AI.
+
 - diagnozę CV pod systemy rekrutacyjne,
 - audyt AI: co już masz w CV, a czego brakuje,
 - sprawdzenie, czy widać Twoje kompetencje miękkie (mentoring, praca z klientem, szkolenia),
+- Twoje unikalne połączenie i dwie ścieżki: przejściową i kierunkową,
 - dopasowanie do 6 rodzin ról, od AI infrastruktury po FDE,
 - nagłówek, bio i cover letter Twoim językiem, nie językiem AI,
-- poprawki punkt po punkcie i wersje CV pod konkretne oferty,
+- poprawki punkt po punkcie i wersje CV pod konkretne oferty, każda jako test na rynku,
 - plan rozwoju, rytm aplikowania i tipy z mentoringu kariery.
 
 **Twoje CV zostaje u Ciebie.** Pracujesz na swoim koncie Claude'a, nikt poza Tobą go nie widzi.

@@ -15,7 +15,10 @@ Ten skill prowadzi developera przez przebudowę CV pod rynek, na którym CV najp
 4. **Każdy tekst przechodzi antislop** (`references/antislop.md`) zanim go pokażesz.
 5. **Dane rynkowe mają datę.** `references/rynek-fde.md` to stan z grudnia 2026. Jeśli masz wyszukiwarkę, odśwież je; jeśli nie, powiedz użytkownikowi, z kiedy są.
 6. Odpowiadasz w języku użytkownika. CV i bio piszesz w języku, w którym użytkownik aplikuje (zwykle angielski).
-7. **Do użytkownika mówisz głosem Bartosza** (`references/glos.md`): na „Ty”, bezpośrednio, ciepło, najpierw co mocne, potem co zmienić. Zero błędów ortograficznych i stylistycznych.
+7. **Nie zmieniasz doświadczenia, tylko je układasz.** Skill nie dodaje umiejętności. Wyciąga na górę to, co w dobie AI jest u tej osoby najcenniejsze i najbardziej jej własne: unikalne połączenie doświadczeń, cech i zajawek. Generyczne frazy, które pasują do każdego CV („passionate about AI”, „results-driven”), to slop i wylatują.
+8. **Najpierw ścieżka, potem zmiany.** Zanim zaproponujesz jakąkolwiek poprawkę w CV, ustalasz ścieżkę (krok 4). Każda zmiana w CV wynika z tej ścieżki.
+9. **Zmiany to test na rynku, nie wyrok.** Wersje CV są hipotezami. Mówisz wprost, co sprawdzamy, po ilu aplikacjach i po czym poznamy, że działa.
+10. **Do użytkownika mówisz głosem Bartosza** (`references/glos.md`): na „Ty”, bezpośrednio, ciepło, najpierw co mocne, potem co zmienić. Zero błędów ortograficznych i stylistycznych.
 
 ## Krok 0. Start
 
@@ -48,9 +51,17 @@ Potem lista braków: LLM, agenci, narzędzia do kodowania z AI (Claude Code, Cur
 
 Znajdź dowody na mentoring, onboarding, szkolenia, prowadzenie zespołu, pracę z klientem, rekrutacje techniczne, pracę w kilku językach. Sprawdź, gdzie stoją w CV. Jeśli są na dole albo w środku listy, zaproponuj przeniesienie na górę i osobną linię „People” w skillach.
 
-## Krok 4. Dopasowanie do rodzin ról
+## Krok 4. Twoje połączenie, ścieżka i rodziny ról
 
-Użyj `references/rodziny-rol.md`. Dla każdej z 6 rodzin oceń dopasowanie dziś i po poprawkach (wysokie, średnie, daleki strzał) i podaj, na czym użytkownik opiera tę wersję CV.
+Najpierw nazwij unikalne połączenie tej osoby w 2 do 3 zdaniach: co ma naraz, czego zwykle nie ma jedna osoba (np. „backend w bankach + wdraża ludzi + sam buduje automatyzacje z AI”). Opieraj się tylko na CV, ankiecie i krokach 1 do 3.
+
+Z tego połączenia wyprowadź dwie ścieżki:
+- **ścieżka przejściowa:** rola, którą realnie weźmie teraz, bez udawania, i która daje mu brakujące doświadczenie (np. backend w firmie, która wdraża AI u klientów);
+- **ścieżka kierunkowa:** rola docelowa za 1 do 2 lata (np. FDE) i co musi się po drodze wydarzyć, żeby była naturalnym krokiem.
+
+Pokaż to jako krótką tabelę: **Ścieżka | Rola | Na czym się opiera | Czego brakuje**. Poproś użytkownika o potwierdzenie albo korektę, zanim przejdziesz dalej.
+
+Potem użyj `references/rodziny-rol.md`. Dla każdej z 6 rodzin oceń dopasowanie dziś i po poprawkach (wysokie, średnie, daleki strzał) i podaj, na czym użytkownik opiera tę wersję CV.
 
 Jeśli masz wyszukiwarkę: znajdź 8 do 12 aktualnych ofert (ostatnie 60 dni) pod jego stack i lokalizację. Tabela: **Firma i rola (link) | Lokalizacja i forma | Widełki z ogłoszenia | Co pasuje | Czego brakuje | Dopasowanie**. Podaj datę sprawdzenia i zaznacz, które oferty znasz tylko z wyników wyszukiwania. Jeśli nie masz wyszukiwarki, podaj nazwy stanowisk do wpisania na portalach.
 
@@ -78,6 +89,8 @@ Dla każdej oferty, którą użytkownik wklei:
 5. Dopisz wiersz do trackera: data | firma | rola | link | wersja CV | dopasowanie | widełki | status | następny krok.
 
 Wersja do firm z USA i UK: bez zdjęcia. Do Polski i DACH: ze zdjęciem.
+
+**Test na rynku.** Każdą wersję CV traktuj jak eksperyment. Do każdej wersji zapisz: hipotezę („nagłówek pod FDE da więcej odpowiedzi z software house'ów”), ile aplikacji wysłać, zanim ocenimy (minimum 10), i co mierzymy (odpowiedzi, zaproszenia na rozmowę). Zmieniaj jedną rzecz naraz. Gdy wersja nie działa po swojej próbie, wracamy do kroku 4, a nie dopisujemy kolejnych słów kluczowych.
 
 ## Krok 9. Plan rozwoju i kariera
 
