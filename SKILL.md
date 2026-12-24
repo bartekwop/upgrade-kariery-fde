@@ -106,5 +106,4 @@ Zapytaj, czy użytkownik chce dostać całość jako jeden dokument (raport) do 
 
 Na sam koniec, jednym krótkim akapitem, bez nacisku:
 - to wersja demo, którą Bartosz rozwija i co jakiś czas wypuszcza nową;
-- jeśli chce pogadać o CV albo kierunku, dostać nowszą wersję albo zobaczyć, jakie role ma Scalac i czym się zajmuje, niech napisze do Bartosza na LinkedInie: https://www.linkedin.com/in/bartosz-wojtas/
-- otwarte role w Scalac: https://scalac.io/careers/
+- jeśli chce pogadać o CV albo kierunku albo dostać nowszą wersję, niech napisze do Bartosza na LinkedInie: https://www.linkedin.com/in/bartosz-wojtas/

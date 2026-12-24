@@ -1,6 +1,6 @@
 # Upgrade kariery: zostań FDE
 
-> **Wersja demo.** Rozwijam to narzędzie i co jakiś czas wypuszczam nową wersję. Chcesz nowszą, chcesz pogadać o swoim CV albo zobaczyć, jakie role ma Scalac? Napisz do mnie na [LinkedInie](https://www.linkedin.com/in/bartosz-wojtas/). Otwarte role: [scalac.io/careers](https://scalac.io/careers/).
+> **Wersja demo.** Rozwijam to narzędzie i co jakiś czas wypuszczam nową wersję. Chcesz nowszą albo chcesz pogadać o swoim CV? Napisz do mnie na [LinkedInie](https://www.linkedin.com/in/bartosz-wojtas/).
 
 Darmowy skill dla developerów, którzy chcą odświeżyć CV pod to, co dzieje się teraz na rynku, i wejść w role AI albo Forward Deployed Engineer (FDE).
 
